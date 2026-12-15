@@ -1,0 +1,60 @@
+{
+  "clan_id": "3108439872",
+  "region": "ME",
+  "group_id": "3108439872_3",
+  "created_at": 1797319095.364421,
+  "accounts": [
+    {
+      "uid": "8566585221",
+      "password": "Ff_nBksOY0vyTpMA",
+      "account_id": "19427499278",
+      "nickname": "Linux1405128",
+      "jwt_token": "",
+      "server_url": "https://clientbp.ppmainecoonghj.com",
+      "functional_addrs": "",
+      "informational_addrs": "",
+      "server_time": 1797319091,
+      "aes_ak": "",
+      "iv_i": ""
+    },
+    {
+      "uid": "8566585322",
+      "password": "Ff_7CTqTSxtRDI5m",
+      "account_id": "19427499501",
+      "nickname": "Linux5303525",
+      "jwt_token": "",
+      "server_url": "https://clientbp.ppmainecoonghj.com",
+      "functional_addrs": "",
+      "informational_addrs": "",
+      "server_time": 1797319091,
+      "aes_ak": "",
+      "iv_i": ""
+    },
+    {
+      "uid": "8566587886",
+      "password": "Ff_bM8USzWMIV7idr",
+      "account_id": "19427504627",
+      "nickname": "Linux2916617",
+      "jwt_token": "",
+      "server_url": "https://clientbp.ppmainecoonghj.com",
+      "functional_addrs": "",
+      "informational_addrs": "",
+      "server_time": 1797319091,
+      "aes_ak": "",
+      "iv_i": ""
+    },
+    {
+      "uid": "8566587908",
+      "password": "Ff_D0FbnE8MMxWYL",
+      "account_id": "19427504672",
+      "nickname": "Linux9645742",
+      "jwt_token": "",
+      "server_url": "https://clientbp.ppmainecoonghj.com",
+      "functional_addrs": "",
+      "informational_addrs": "",
+      "server_time": 1797319091,
+      "aes_ak": "",
+      "iv_i": ""
+    }
+  ]
+}

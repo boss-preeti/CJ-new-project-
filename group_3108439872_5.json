@@ -1,0 +1,34 @@
+{
+  "clan_id": "3108439872",
+  "region": "ME",
+  "group_id": "3108439872_5",
+  "created_at": 1797319098.9863799,
+  "accounts": [
+    {
+      "uid": "8566587903",
+      "password": "Ff_XkT6V428kaGnt",
+      "account_id": "19427504704",
+      "nickname": "Linux2879850",
+      "jwt_token": "",
+      "server_url": "https://clientbp.ppmainecoonghj.com",
+      "functional_addrs": "",
+      "informational_addrs": "",
+      "server_time": 1797319091,
+      "aes_ak": "",
+      "iv_i": ""
+    },
+    {
+      "uid": "8566587921",
+      "password": "Ff_AFla1aihFtU8uD",
+      "account_id": "19427504721",
+      "nickname": "Linux4391869",
+      "jwt_token": "",
+      "server_url": "https://clientbp.ppmainecoonghj.com",
+      "functional_addrs": "",
+      "informational_addrs": "",
+      "server_time": 1797319091,
+      "aes_ak": "",
+      "iv_i": ""
+    }
+  ]
+}
